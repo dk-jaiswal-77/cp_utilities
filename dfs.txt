@@ -1,0 +1,6 @@
+private void dfs(int node, int[] visitedArr, ArrayList<Integer>[] adjList) {
+    visitedArr[node] = 1;
+    for (Integer adjNode : adjList[node]) {
+        if (visitedArr[adjNode] == 0) dfs(adjNode, visitedArr, adjList);
+    }
+}
